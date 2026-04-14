@@ -1,0 +1,21 @@
+ # Node
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Build folders
+dist/
+build/
+
+# Databases
+*.db
+*.sqlite
